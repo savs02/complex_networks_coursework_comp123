@@ -43,7 +43,7 @@ Q2: EMERGING VS TRADITIONAL POWERS
 Emerging: 20.1 ties/country (n=16)
 Traditional: 10.9 ties/country (n=11)
 Difference: 9.2
-Permutation p-value: 0.0463
+Permutation p-value: 0.0486
 Mann-Whitney p-value: 0.0771
 Finding: Significant
 
@@ -70,5 +70,5 @@ Top 15 brokers:
 COMMUNITY DETECTION
 ----------------------------------------
 Algorithm: Louvain
-Communities: 8
-Modularity: 0.212
+Communities: 7
+Modularity: 0.217
