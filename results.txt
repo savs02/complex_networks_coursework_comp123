@@ -1,0 +1,74 @@
+DIPLOMATIC NETWORK ANALYSIS
+============================================================
+
+NETWORK PROPERTIES
+----------------------------------------
+Nodes: 198
+Edges: 1762
+Density: 0.0452
+In-degree range: 0–62
+Out-degree range: 0–47
+Weakly connected: True
+Avg path length: 2.27
+Diameter: 5
+Avg clustering: 0.16
+Reciprocity: 0.30
+Degree assortativity: -0.20
+Region assortativity: 0.09
+Cross-regional fraction: 66.7%
+
+YEARLY METRICS
+----------------------------------------
+Year   Edges    Cross%     Em Ties    Tr Ties   
+2013   150      67.3       41         14        
+2014   174      70.7       46         20        
+2015   128      64.8       20         9         
+2016   375      70.1       73         24        
+2017   275      59.6       34         27        
+2018   147      74.8       25         7         
+2019   91       62.6       10         10        
+2020   128      62.5       26         8         
+2021   98       50.0       20         3         
+2022   222      71.6       31         7         
+
+Q1: CROSS-REGIONAL BRIDGING
+----------------------------------------
+Early period (2013–2016): 68.3%
+Late period (2019–2022): 61.7%
+Change: -6.6 percentage points
+Finding: Re-regionalisation
+
+Q2: EMERGING VS TRADITIONAL POWERS
+----------------------------------------
+Emerging: 20.1 ties/country (n=16)
+Traditional: 10.9 ties/country (n=11)
+Difference: 9.2
+Permutation p-value: 0.0463
+Mann-Whitney p-value: 0.0771
+Finding: Significant
+
+Q3: BROKERAGE
+----------------------------------------
+Top 10 composition: 6 emerging, 1 traditional, 3 other
+Top 15 brokers:
+   1. Qatar                     0.1244 (Emerging)
+   2. United Arab Emirates      0.1147 (Emerging)
+   3. Turkey                    0.0954 (Emerging)
+   4. United Kingdom            0.0419 (Traditional)
+   5. Nigeria                   0.0341 (Emerging)
+   6. Kuwait                    0.0332 (Emerging)
+   7. Saudi Arabia              0.0309 (Emerging)
+   8. Switzerland               0.0271 (Other)
+   9. Morocco                   0.0270 (Other)
+  10. Venezuela                 0.0258 (Other)
+  11. Somalia                   0.0248 (Other)
+  12. Australia                 0.0238 (Traditional)
+  13. China                     0.0230 (Emerging)
+  14. Holy See (Vatican)        0.0225 (Other)
+  15. Ethiopia                  0.0216 (Other)
+
+COMMUNITY DETECTION
+----------------------------------------
+Algorithm: Louvain
+Communities: 8
+Modularity: 0.212

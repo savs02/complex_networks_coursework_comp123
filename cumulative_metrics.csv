@@ -1,0 +1,2 @@
+nodes,edges,density,in_degree_min,in_degree_max,out_degree_min,out_degree_max,reciprocity,is_weakly_connected,avg_path_length,diameter,avg_clustering,degree_assortativity,region_assortativity
+198,1762,0.04517253755832436,0,62,0,47,0.2985244040862656,True,2.266215454032713,5,0.157733776481267,-0.2042541418637269,0.09049055566025595
